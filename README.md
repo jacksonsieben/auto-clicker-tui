@@ -1,24 +1,18 @@
 # Advanced Auto Clicker (TUI)
 
-A cross-platform auto clicker that runs in your terminal. Works on Windows,
-macOS and Linux, installs without admin rights, and needs no GUI toolkit.
+A cross-platform auto clicker that runs in your terminal, and keeps Microsoft
+Teams, Slack and the rest from flipping you to *Away*. Works on Windows, macOS
+and Linux, installs without admin rights, and needs no GUI toolkit.
 
-```
-┌─ Advanced Auto Clicker ─────────────────────────────────┐
-│  Clicking │ Advanced │ Stay online │ Profiles │ Help    │
-│                                                          │
-│  Click interval                                          │
-│   Hours    Minutes   Seconds   Millisec                  │
-│  [  0  ]  [  0   ]  [  1   ]  [  0    ]                  │
-│  Every 1s  (~1.0 clicks/sec)                             │
-│                                                          │
-│  Mouse button                                            │
-│  (•) Left  ( ) Right  ( ) Middle                         │
-│                                                          │
-│  Idle   Press F6 or Start to begin.                      │
-│  [        Start        ][        Stop        ]           │
-└──────────────────────────────────────────────────────────┘
-```
+<p>
+  <img src="docs/screenshots/clicking.png" width="49%" alt="Clicking tab: interval, mouse button, start and stop">
+  <img src="docs/screenshots/stay-online.png" width="49%" alt="Stay online tab: nudge method and interval">
+</p>
+
+**Get it:** a ready-to-run binary for Windows, macOS or Linux on
+[itch.io](https://jacksonsieben.itch.io/stay-online-auto-clicker), or from
+source with `pip install --user git+https://github.com/jacksonsieben/auto-clicker-tui.git`
+(details in [Install](#install)).
 
 ## Features
 
